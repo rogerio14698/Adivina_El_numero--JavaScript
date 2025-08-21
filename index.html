@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adivina el Numero</title>
+    <link href="css.css" rel="stylesheet">
+</head>
+
+<body>
+    <div class="contenedor">
+        <h1>🎯 Adivina el número</h1>
+        <p>He pensado un número entre 1 y 100<br> Tienes 8 intentos</p>
+        <input type="number" id="numero" placeholder="Tu número" min="1" max="100">
+        <br>
+        <button onclick="jugar()">Probar</button>
+        <p class="mensaje" id="mensaje"></p>
+    </div>
+
+    <script src="juego.js" defer></script>
+</body>
+
+</html>
